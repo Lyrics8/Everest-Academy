@@ -1,0 +1,53 @@
+{
+  "id": "1418902198892495001",
+  "name": "Everest Academy",
+  "instant_invite": null,
+  "channels": [
+    {
+      "id": "1422931391754014800",
+      "name": "Events",
+      "position": 0
+    },
+    {
+      "id": "1418927455820841000",
+      "name": "Général",
+      "position": 3
+    },
+    {
+      "id": "1418927246961279077",
+      "name": "Parties Personnalisées",
+      "position": 2
+    }
+  ],
+  "members": [
+    {
+      "id": "0",
+      "username": "LE_twix",
+      "discriminator": "0000",
+      "avatar": null,
+      "status": "online",
+      "avatar_url": "https://cdn.discordapp.com/widget-avatars/OdovK2kHVX8AirukHS5OFA-Jc8niayEfgDKa4gtUhCI/vJq5vvRvBO1zmqFZmcpYk2MbNrr50Y_RKup9_ppDe6pd8JyF0Gxm3PWl3BSEHvzJCH4gp60WGV9p5-pnBjqo-g2E0vLDXL6V_gd_fqswq30oG-fkcpZdw76R3TCHiiihq5Sgi9SIzFhkHVo"
+    },
+    {
+      "id": "1",
+      "username": "Lyrics8",
+      "discriminator": "0000",
+      "avatar": null,
+      "status": "online",
+      "avatar_url": "https://cdn.discordapp.com/widget-avatars/DwFG6q1OERetBwu53x--qgNOBeSPYwphvLAteSz_7Dk/JPTboXKzJfEsBv2uV9jejXS-V1bwmzG2_-vhh1K4-eZtmLruIl9itW-it-XUZwi2dv2u0sMN7AbpGjS9hhHxrDcTUtOfsK-xAAt7W1BxL7UtJ6Xz_bF4_v4KnNikE_fUR94lF999Uji92Lo"
+    },
+    {
+      "id": "2",
+      "username": "MEE6",
+      "discriminator": "0000",
+      "avatar": null,
+      "status": "online",
+      "avatar_url": "https://cdn.discordapp.com/widget-avatars/XYyws8qaSVzZMyCZvxkVfkII-nBKv-Qv4Xp_wlEmqsU/VJOPuVidMSe_LBHMq0BW_j7CrXv0Roe9jVgTvYXsJ7ofxLZxeEWKphPRt2voiIptqz3fnoo48QCOSHN4HBkVAyYyjLiop12B2r69N4UrhwW54iSbrCkvS7rVfdYLYQUNDFQJqKAXXnuc-Q",
+      "game": {
+        "name": "🎮 /mee6-games 🕹️"
+      }
+    }
+  ],
+  "presence_count": 3
+}
+<iframe src="https://discord.com/widget?id=1418902198892495001&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
